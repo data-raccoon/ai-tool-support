@@ -1,0 +1,47 @@
+[
+  {
+    "file": "cologne-daylight.svg",
+    "lang": "en",
+    "city": "Cologne",
+    "lat": 50.9375,
+    "lon": 6.9603,
+    "tz": "Europe/Berlin",
+    "source": "www.timeanddate.com/sun/germany/cologne"
+  },
+  {
+    "file": "koeln-tageslicht.svg",
+    "lang": "de",
+    "city": "Köln",
+    "lat": 50.9375,
+    "lon": 6.9603,
+    "tz": "Europe/Berlin",
+    "source": "www.timeanddate.com/sun/germany/cologne"
+  },
+  {
+    "file": "weibern-tageslicht.svg",
+    "lang": "de",
+    "city": "Weibern",
+    "lat": 50.4572,
+    "lon": 7.2214,
+    "tz": "Europe/Berlin",
+    "source": "www.timeanddate.com/sun/germany/cologne"
+  },
+  {
+    "file": "new-york-daylight.svg",
+    "lang": "en",
+    "city": "New York",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "tz": "America/New_York",
+    "source": "www.timeanddate.com/sun/usa/new-york"
+  },
+  {
+    "file": "bonn-tageslicht.svg",
+    "lang": "de",
+    "city": "Bonn",
+    "lat": 50.7357,
+    "lon": 7.1006,
+    "tz": "Europe/Berlin",
+    "source": "www.timeanddate.com/sun/germany/bonn"
+  }
+]
