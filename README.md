@@ -9,10 +9,12 @@ project-local rules for coding agents.
 | Tool | Directory | What it does |
 | --- | --- | --- |
 | daylight-charts | [`sunlight-graph/`](sunlight-graph/) | SVG charts of daylight, twilight and full night from winter to summer solstice — "the light returns" — for any location on Earth. Zero runtime dependencies, Node.js ≥ 22, IANA timezones, English and German labels, classic and polar rendering paths. |
+| pdf-crop | [`pdf-crop/`](pdf-crop/) | Dependency-free Python tool for visually cropping regions from PDF pages via incremental updates. Source PDF is never modified. Python 3.10+, standard library only. |
 
 ## Conventions
 
-- Each tool is self-contained in its own directory: own `package.json`,
-  tests, README, and license.
-- Plain Node.js/TypeScript with zero or minimal runtime dependencies.
+- Each tool is self-contained in its own directory: own tests, README,
+  license, and `AGENTS.md`.
+- **Good fit for the job** is the architecture principle — no language or
+  dependency constraints. Choose the right tool for each problem.
 - See each tool's README for usage and its `AGENTS.md` for agent rules.
