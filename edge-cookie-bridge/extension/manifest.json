@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Edge Cookie Bridge",
+  "version": "1.0.0",
+  "description": "Provides cookies for an install-time allowlist of HTTPS hosts to local tools via a native-messaging host.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnL0J53J0FmSEpVqIPCJ/hdEj38d9XZ5EFMMdgaFR0NrssK6Iizv8tiFaamulyxbwrvkCqtdr1Pr0Nn6YCSBM1y+dl/plDcYzt0MVmD54pym2aRWzLFD8ndcR4Fpy/1qpdt59zgtNn7WhK+dHWdUJ1MNUPKRA88HctZTnOihMG/F1zYtgenXNHDuG4fQxzWQcUlJMhNC19orlLp60CpwZCyKpThdFA6OJ6W64sPp8AhvDe5KYl7O3Ie1BlhT4UHucKGPoQreVZ9mGBdrJhSYyLElrPq1Zcu7XSCQuJkyMB32YuSGDy8zNGN1mhcJ/NY7uRluB1lpNSk8ztZ87g3tP6QIDAQAB",
+  "permissions": [
+    "cookies",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "https://youtube.com/*",
+    "https://*.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
