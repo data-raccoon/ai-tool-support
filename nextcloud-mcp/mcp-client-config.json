@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "nextcloud": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy", "Bypass",
+        "-File", "C:\\git\\ai-tool-support\\nextcloud-mcp\\start-nextcloud-mcp.ps1"
+      ]
+    }
+  }
+}
