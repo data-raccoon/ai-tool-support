@@ -1,0 +1,30 @@
+{
+  "$schema": "./mcp.schema.json",
+  "mcpServers": {
+    "local-stdio": {
+      "transport": "stdio",
+      "command": "node",
+      "args": ["C:/path/to/server/index.js"],
+      "env": { "MODE": "stdio" }
+    },
+    "local-http": {
+      "transport": "streamable-http",
+      "url": "http://127.0.0.1:8765/mcp"
+    },
+    "remote-oauth": {
+      "transport": "streamable-http",
+      "url": "https://example.com/mcp",
+      "auth": { "type": "oauth" }
+    },
+    "remote-api-key": {
+      "transport": "streamable-http",
+      "url": "https://example.com/api/mcp",
+      "auth": { "type": "static", "api_key_env": "EXAMPLE_API_KEY" }
+    },
+    "switched-off": {
+      "transport": "sse",
+      "url": "https://example.com/sse",
+      "disabled": true
+    }
+  }
+}

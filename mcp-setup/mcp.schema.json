@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mcp.schema.json",
+  "title": "Canonical MCP client configuration",
+  "description": "Client-neutral MCP server list aligned with the SEP-2633 proposal (draft): https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2633 — see README.md for status tracking and follow-ups. Generate per-client adapters with mcp_adapters.py. String values may reference environment variables as ${VAR_NAME}; secrets are never stored literally.",
+  "type": "object",
+  "required": ["mcpServers"],
+  "additionalProperties": false,
+  "properties": {
+    "mcpServers": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["transport"],
+        "additionalProperties": false,
+        "properties": {
+          "transport": {
+            "enum": ["stdio", "streamable-http", "http", "sse"]
+          },
+          "command": { "type": "string" },
+          "args": { "type": "array", "items": { "type": "string" } },
+          "env": {
+            "type": "object",
+            "additionalProperties": { "type": "string" }
+          },
+          "url": { "type": "string" },
+          "headers": {
+            "type": "object",
+            "additionalProperties": { "type": "string" }
+          },
+          "auth": {
+            "type": "object",
+            "required": ["type"],
+            "additionalProperties": false,
+            "properties": {
+              "type": { "enum": ["oauth", "static"] },
+              "scopes": { "type": "array", "items": { "type": "string" } },
+              "headers": {
+                "type": "object",
+                "additionalProperties": { "type": "string" }
+              },
+              "api_key_env": { "type": "string" },
+              "api_key_header": { "type": "string" },
+              "api_key_format": { "type": "string" }
+            }
+          },
+          "autoApprove": { "type": "array", "items": { "type": "string" } },
+          "disabled": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}
